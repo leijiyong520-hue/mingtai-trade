@@ -5,7 +5,7 @@ import os
 from html import escape
 from catalog_data import CATALOG
 
-BASE = "https://www.mingtai-lighting.com/"
+BASE = "https://leijiyong520-hue.github.io/mingtai-trade/"
 OUT = os.path.dirname(os.path.abspath(__file__))
 EMAIL = "trade@mingtai-lighting.com"
 
@@ -34,7 +34,7 @@ ORG = {
 
 
 def head(title, desc, slug, schema=None, og_type="website", og_image="lifestyle-path-01.jpg"):
-    canonical = BASE + slug
+    canonical = BASE if slug == "index.html" else BASE + slug
     scripts = "\n".join('<script type="application/ld+json">' + json.dumps(s, ensure_ascii=False) + "</script>" for s in (schema or []))
     return f"""<!DOCTYPE html>
 <html lang="en-US">

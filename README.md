@@ -2,7 +2,8 @@
 
 把原来的 toC 零售站改成了面向美国 **分销商 / 景观承包商 / 照明设计师 / OEM 客户** 的工厂站。没有购物车、没有零售价、没有评价——只有产品目录、工厂能力、贸易项目和询价。
 
-- 预览：`http://127.0.0.1:4173/`（B2B 版已切到原地址）
+- 公开预览：`https://leijiyong520-hue.github.io/mingtai-trade/`
+- 本地：`http://127.0.0.1:4173/`
 - 本地启动：`cd mingtai-trade && python3 -m http.server 4173`
 - 重新生成：`python3 build.py`
 - 零售版文件保留在 `../nowwdii/`，仅作对照，不再作为主站
@@ -85,7 +86,7 @@
 
 ## 6. 必须替换的占位信息
 
-1. **域名**：`https://www.mingtai-lighting.com/` 用在 canonical / sitemap / schema；换成真实域名后全局替换。
+1. **域名**：当前 canonical / sitemap / schema 用公开预览地址 `https://leijiyong520-hue.github.io/mingtai-trade/`；正式上线换成真实域名后，改 `build.py` 的 `BASE` 并重新生成。
 2. **邮箱**：`trade@mingtai-lighting.com` 是占位；换成真实 trade 邮箱。
 3. **表单后端**：RFQ 表单目前只做前端成功态，不发送邮件；需接 CRM / 表单服务 / 邮件 API。
 4. **电话/WhatsApp**：未提供，页脚与联系页没有假号码。
